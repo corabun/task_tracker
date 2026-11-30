@@ -95,7 +95,7 @@ def main():
         'list': list_tasks,
     }
     while True:
-        choice = input('add/update/delete from tasks list: ').strip().lower()
+        choice = input('add/update/delete/list: ').strip().lower()
         if choice == 'quit':
             break
         if choice in actions:
