@@ -5,7 +5,7 @@ import json
 
 from pathlib import Path
 
-FILE = Path(__file__).parent / 'CLI.json'
+FILE = Path(__file__).parent / 'tasks.json'
 
 # load_tasks helper
 def load_tasks():
